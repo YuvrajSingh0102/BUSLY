@@ -62,7 +62,7 @@ BUSLY stores everything **on your phone only**. Nothing is uploaded anywhere.
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/<your-username>/BUSLY.git
+   git clone https://github.com/YuvrajSingh0102/BUSLY.git
    ```
 2. Open the folder in **Android Studio** (Ladybug or newer) and let Gradle sync.
 3. Connect an Android phone (USB or Wireless debugging) and press **Run ▶**.
@@ -110,4 +110,4 @@ MIT License. See [LICENSE](LICENSE).
 
 ## 👤 Author
 
-Made by **<your name>**. Student project built with Kotlin and Jetpack Compose.
+Made by **<Yuvraj Singh Nathawat>**. Student project built with Kotlin and Jetpack Compose.
