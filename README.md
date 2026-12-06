@@ -36,7 +36,7 @@ Built for **students** and **busy professionals**.
 
 | Setup | Timer | Analytics |
 |:---:|:---:|:---:|
-| ![Setup](docs/screenshots/setup.png) | ![Timer](docs/screenshots/timer.png) | ![Analytics](docs/screenshots/analytics.png) |
+| ![Setup](docs/screenshots/setup.jpeg) | ![Timer](docs/screenshots/timer.jpeg) | ![Analytics](docs/screenshots/analytics.jpeg) |
 
 ## 🧰 Tech stack
 
@@ -110,4 +110,4 @@ MIT License. See [LICENSE](LICENSE).
 
 ## 👤 Author
 
-Made by **<Yuvraj Singh Nathawat>**. Student project built with Kotlin and Jetpack Compose.
+Made by **Yuvraj Singh Nathawat**. Student project built with Kotlin and Jetpack Compose.
