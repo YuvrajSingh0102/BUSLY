@@ -110,4 +110,4 @@ MIT License. See [LICENSE](LICENSE).
 
 ## 👤 Author
 
-Made by **<your name>**. Student project built with Kotlin and Jetpack Compose.
+Made by **Yuvraj Singh Nathawat**. Student project built with Kotlin and Jetpack Compose.
